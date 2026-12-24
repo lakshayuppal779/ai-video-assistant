@@ -1,6 +1,10 @@
 # 🎬 AI Video Assistant
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lakshay-ai-video-assistant.streamlit.app/)
+
 Meeting and video intelligence. Give it a YouTube URL or a local recording and get a title, summary, action items, key decisions, open questions and a chat that answers from the transcript.
+
+🔗 **Live Demo:** [lakshay-ai-video-assistant.streamlit.app](https://lakshay-ai-video-assistant.streamlit.app/)
 
 ## Features
 
